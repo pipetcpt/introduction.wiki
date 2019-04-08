@@ -1,4 +1,4 @@
-![](https://github.com/pipetcpt/introduction/assets/blob/master/PIPET-A-01.JPG?raw=true)
+![](https://github.com/pipetcpt/introduction/blob/master/assets/PIPET-A-01.JPG?raw=true)
 
 # 목표
 
