@@ -1,3 +1,6 @@
+![](https://github.com/pipetcpt/introduction/blob/master/PIPET-A-01.JPG?raw=true)
+
+
 1-가. 연구소설립 목적의 적합성 (2년 간 연구소 활동 및 성과에 대한 기획서를 제출) : 1       * 
 
 - 평가실적 대상기간 : 2017.03.01 ~ 2019.2.28.
