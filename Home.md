@@ -16,3 +16,7 @@
     1. 집단(population)의 자료를 비선형 혼합효과 모형(non-linear mixed effect model) 및 여러 가지 통계학적 방법으로 분석함
     2. 임상시험, 신약개발, 환자진료에 적용할 수 있는 계량약리학적 연구방법을 개발하여 적용하고, 관련 인력에게 교육하고자 함
 3. 학술모임, 출판 작업, 공동 연구를 통하여 계량약리학자와 신약개발 담당자, 임상의사, 규제기관 사이에 소통할 수 있는 장을 마련하고자 한다.
+
+# Mission Statement
+
+"To provide suitably qualified and motivated pharmacometricians with theoretical and practical knowledge so that they can accurately perform pharmacometric analyses and effectively communicate with pharmaceutical industries and clinical researchers"
